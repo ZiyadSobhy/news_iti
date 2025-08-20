@@ -1,0 +1,115 @@
+/// status : "ok"
+/// totalResults : 36
+/// articles : [{"source":{"id":"abc-news","name":"ABC News"},"author":"The Associated Press","title":"5th person dies after a Legionnaires’ disease outbreak sickens dozens in New York City - ABC News","description":"A fifth person has died in connection with a Legionnaires’ disease outbreak in New York City","url":"https://abcnews.go.com/US/wireStory/5th-person-dies-after-legionnaires-disease-outbreak-sickens-124778230","urlToImage":"https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg","publishedAt":"2025-08-19T18:44:09Z","content":"NEW YORK -- A fifth person has died in connection with a Legionnaires disease outbreak in New York City, health officials said.\r\nThe outbreak in Central Harlem has sickened dozens since it began in l… [+1017 chars]"},{"source":{"id":null,"name":"Hollywood Reporter"},"author":"Winston Cho","title":"Dr. Phil’s Bankrupt Media Company Sued Over $500 Million TV Deal - The Hollywood Reporter","description":"Partner Trinity Broadcasting and Phil McGraw's Merit Street are suing each other in bankruptcy court over a purported ten-year deal under which Dr. Phil would make 160 new 90-minute episodes of his show.","url":"http://www.hollywoodreporter.com/business/business-news/dr-phil-merit-street-sued-partner-fraud-breach-of-contract-1236347893/","urlToImage":"https://www.hollywoodreporter.com/wp-content/uploads/2025/07/GettyImages-2043316157.jpg?crop=0px%2C61px%2C3268px%2C1828px&resize=1440%2C810","publishedAt":"2025-08-19T18:18:30Z","content":"The bankruptcy of Dr. Phil‘s Merit Street Media has taken another turn, with its distribution partner suing the company for fraud and breach of contract.\r\nIn a lawsuit filed in Texas federal court on… [+4738 chars]"},{"source":{"id":null,"name":"Hollywood Reporter"},"author":"Rick Porter","title":"Duffer Brothers Officially Move to Paramount With Exclusive Four-Year Deal - The Hollywood Reporter","description":"The ‘Stranger Things’ creators will create movie, TV and streaming projects for the studio, with a focus on tentpole films.","url":"http://www.hollywoodreporter.com/business/business-news/stranger-things-creators-matt-ross-duffer-paramount-deal-1236347953/","urlToImage":"https://www.hollywoodreporter.com/wp-content/uploads/2025/08/Matt-Duffer-Ross-Duffer-Main-2025.jpg?w=1296&h=730&crop=1","publishedAt":"2025-08-19T18:01:30Z","content":"The new Paramount has officially made its first big talent deal: Stranger Things creators Matt and Ross Duffer are moving to the studio.\r\nParamount and parent company Skydance made the announcement M… [+4003 chars]"},{"source":{"id":null,"name":"NPR"},"author":"Bill Chappell","title":"Hurricane Erin update: Forecast sees huge storm moving closer to U.S. - NPR","description":"Forecasts nudge Erin's likely path to the west, increasing the risks at U.S. beaches. Experts say the storm's massive size, rather than its windspeeds, is what makes it a threat.","url":"https://www.npr.org/2025/08/19/nx-s1-5507004/hurricane-erin-forecast-outer-banks-east-coast","urlToImage":"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1418x798+0+141/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F4b%2Fa3%2F096591234e1980a3dad2d7faf8f6%2Fhurricane-erin-forecast-cone-path.jpg","publishedAt":"2025-08-19T17:38:53Z","content":"Hurricane Erin is moving closer to the Eastern seaboard, bringing dangerous rip currents and flood risks that have prompted evacuation orders and states of emergency in two North Carolina counties.\r\n… [+5399 chars]"},{"source":{"id":"cnn","name":"CNN"},"author":"Ted  Barrett, Sarah Ferris","title":"House panel to make Epstein files public after redactions to protect victim identities - CNN","description":"The House Committee on Oversight and Government Reform intends to make public some files it subpoenaed related to the Jeffrey Epstein case, though it will first redact them to shield victims’ IDs and other sensitive matters, a committee spokesperson said Tues…","url":"https://www.cnn.com/2025/08/19/politics/epstein-files-release-house-committee","urlToImage":"https://media.cnn.com/api/v1/images/stellar/prod/c-2225599438.jpg?c=16x9&q=w_800,c_fill","publishedAt":"2025-08-19T17:33:00Z","content":"The House Committee on Oversight and Government Reform intends to make public some files it subpoenaed related to the Jeffrey Epstein case, though it will first redact them to shield victims IDs and … [+1929 chars]"},{"source":{"id":"associated-press","name":"Associated Press"},"author":null,"title":"John Wall, 5-time All-Star, retires after 11 NBA seasons - AP News","description":"John Wall is retiring after 11 NBA seasons. The 34-year-old Wall spent most of his career with the Washington Wizards, who picked him first overall in the 2010 draft. He also played for the Houston Rockets and Los Angeles Clippers. Wall announced his retireme…","url":"https://apnews.com/article/john-wall-retires-nba-c017472204179042ca90e0e3dea30c3b","urlToImage":"https://dims.apnews.com/dims4/default/b97a9ee/2147483647/strip/true/crop/3062x1722+0+158/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F50%2Fea%2F2f1132e5d8e12ae994748d1c7b81%2Fd9255265ebbb41e7bc15c24298ef8d04","publishedAt":"2025-08-19T17:22:00Z","content":"John Wall is retiring after 11 NBA seasons.\r\nWall, 34, played most of his career with the Washington Wizards after they made him the first overall pick in the 2010 draft out of Kentucky. The five-tim… [+983 chars]"},{"source":{"id":"associated-press","name":"Associated Press"},"author":null,"title":"NASA’s Webb telescope finds a new tiny moon around Uranus - AP News","description":"The Webb Space Telescope has spotted a new tiny moon orbiting Uranus. NASA announced the discovery on Tuesday. The moon appears to be just six miles wide. It was spotted by the telescope’s near-infrared camera during observations in February. Scientists think…","url":"https://apnews.com/article/new-moon-uranus-jwst-5b348bb1443477ebad62bed7245abbf3","urlToImage":"https://dims.apnews.com/dims4/default/9633a06/2147483647/strip/true/crop/1720x968+0+376/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa0%2F31%2F300d61940a8923e2bfc29b7bb53f%2F3a6406f7e33143aeaf46e8fb2a1c9ab8","publishedAt":"2025-08-19T16:40:00Z","content":"NEW YORK (AP) The Webb Space Telescope has spotted a new tiny moon orbiting Uranus.\r\nThe new member of the lunar gang, announced Tuesday by NASA, appears to be just six miles (10 kilometers) wide. It… [+971 chars]"},{"source":{"id":"cbs-news","name":"CBS News"},"author":"Kathryn  Watson","title":"State Department revokes over 6,000 student visas, citing law breaking and overstays - CBS News","description":"More than a million foreign students study in the U.S. each year.","url":"https://www.cbsnews.com/news/student-visas-revoked-state-department/","urlToImage":"https://assets2.cbsnewsstatic.com/hub/i/r/2025/05/21/f81b94de-66d1-46a3-ab8a-69442dd76420/thumbnail/1200x630/11af038bef819f222cd2597533c46c3a/rubio2.jpg","publishedAt":"2025-08-19T16:05:46Z","content":"Washington — The State Department says it has revoked more than 6,000 student visas for overstays and violations of the law. \r\nThe vast majority of those violations or alleged violations entailed ass… [+1890 chars]"},{"source":{"id":null,"name":"The Texas Tribune"},"author":"By Kayla Guo","title":"Rep. Nicole Collier spends night on Texas House floor after refusing police escort - The Texas Tribune","description":"The Fort Worth Democrat refused to sign a permission slip that allowed quorum-breaking lawmakers to leave the Capitol while being shadowed by a state trooper.","url":"https://www.texastribune.org/2025/08/19/nicole-collier-texas-house-dps-escort-redistricting-quorum/","urlToImage":"https://thumbnails.texastribune.org/25R_rIG-Ihs1NwGmm0iL42mPVzo=/1200x630/filters:quality(95):focal(0x0:3000x2000)/static.texastribune.org/media/files/d7a387c451cc5309b3e248193a1d8587/0818%20Collier%20Protest%20REUTERS%20TT%2001.jpg","publishedAt":"2025-08-19T16:05:39Z","content":"Audio recording is automated for accessibility. Humans wrote and edited the story. See our AI policy, and give us feedback.\r\nSign up for The Brief, The Texas Tribunes daily newsletter that keeps read… [+3853 chars]"},{"source":{"id":"the-washington-post","name":"The Washington Post"},"author":"Lena H. Sun","title":"Defying RFK Jr., pediatric group urges covid shots for young kids - The Washington Post","description":"The American Academy of Pediatrics recommends all children ages 6 months to 23 months old receive a coronavirus vaccine as federal officials move to roll back recommendations.","url":"https://www.washingtonpost.com/health/2025/08/19/kids-vaccines-american-academy-pediatrics-rfk-cdc/","urlToImage":"https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/5VBW26FVXYA2A6ORPVIODSR5MY_size-normalized.jpg&w=1440","publishedAt":"2025-08-19T15:57:40Z","content":"The American Academy of Pediatrics on Tuesdayurged parents to get their youngest children vaccinated for covid, part of a broader effort by medical organizations to bypass Health and Human Services S… [+94 chars]"},{"source":{"id":null,"name":"Forbes"},"author":"Zachary Folk","title":"Home Depot Warns Prices Could Change As It Misses Earnings and Revenue Estimates - Forbes","description":"Retailers including Lowe’s and Walmart will hold earnings calls this week, which could indicate the impact of tariffs on spending.","url":"https://www.forbes.com/sites/zacharyfolk/2025/08/19/home-depot-warns-of-price-changes-from-tariffs-after-missing-quarterly-earnings/","urlToImage":"https://imageio.forbes.com/specials-images/imageserve/68a48c66dfb4e79d7d948351/0x0.jpg?format=jpg&crop=1101,619,x0,y79,safe&height=900&width=1600&fit=bounds","publishedAt":"2025-08-19T15:53:02Z","content":"Home Depot could see some modest price movement after previously saying they would not raise prices due to tariffs, the Wall Street Journal reported Tuesday, as the retailer missed estimates for earn… [+2936 chars]"},{"source":{"id":null,"name":"NPR"},"author":"The Associated Press","title":"Air Canada says flights will resume Tuesday night after flight attendants strike ends - NPR","description":"Air Canada said it will gradually restart operations after reaching a deal with the flight attendants' union to end a strike that disrupted the travel plans of hundreds of thousands of travelers.","url":"https://www.npr.org/2025/08/19/nx-s1-5507052/air-canada-flights-resume-flight-attendants-union-strike","urlToImage":"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F75%2F01%2F8739eda84fda8295e0c41b6e5805%2Fap25230699753101.jpg","publishedAt":"2025-08-19T15:25:59Z","content":"TORONTO Air Canada said Tuesday it will gradually restart operations after reaching an agreement with the union for 10,000 flight attendants to end a strike that disrupted the travel plans of hundred… [+3408 chars]"},{"source":{"id":"cnn","name":"CNN"},"author":"Zachary Cohen","title":"Hegseth pushes out Air Force chief of staff in latest Pentagon shake-up - CNN","description":"The US Air Force chief of staff, Gen. David Allvin, abruptly announced Monday that he will retire halfway through his four-year term. The move came after Allvin learned that Defense Secretary Pete Hegseth planned to push him out of the job, according to a sou…","url":"https://www.cnn.com/2025/08/19/politics/hegseth-pushes-out-air-force-chief-of-staff","urlToImage":"https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2206272843.jpg?c=16x9&q=w_800,c_fill","publishedAt":"2025-08-19T15:24:00Z","content":"The US Air Force chief of staff, Gen. David Allvin, abruptly announced Monday that he will retire halfway through his four-year term. The move came after Allvin learned that Defense Secretary Pete He… [+1878 chars]"},{"source":{"id":null,"name":"9to5google.com"},"author":"Abner Li","title":"Jimmy Fallon is ‘officially hosting’ Google’s Pixel 10 event - 9to5Google","description":"Google teased a star-studded Pixel 10 keynote, and it now turns out that Jimmy Fallon will actually be hosting Made by Google 2025.","url":"http://9to5google.com/2025/08/19/pixel-10-event-host/","urlToImage":"https://i0.wp.com/9to5google.com/wp-content/uploads/sites/4/2025/08/Pixel-10-Jimmy-Fallon.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1","publishedAt":"2025-08-19T15:24:00Z","content":"On Friday, Google teased a star-studded Pixel 10 keynote, and it now turns out that Jimmy Fallon will actually be hosting Made by Google 2025.\r\nAccording to a teaser shared by “Google Pixel” on Insta… [+1735 chars]"},{"source":{"id":null,"name":"BBC News"},"author":"https://www.facebook.com/bbcnews","title":"Trump rules out sending US troops to Ukraine as part of security guarantees - BBC","description":"The US president says Russia's Vladimir Putin would face a \"rough situation\" if he doesn't co-operate in the peace process.","url":"https://www.bbc.com/news/live/cz93ve1p952t","urlToImage":"https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c0dd/live/b3cb4730-7cf9-11f0-b048-e3872696e5df.jpg","publishedAt":"2025-08-19T15:22:30Z","content":"Paul AdamsDiplomatic correspondent\r\nKyivs European allies are keen to capitalise on yesterdays sense of momentum, engaging with the Trump administration while they feel they have the presidents atten… [+1490 chars]"},{"source":{"id":"the-washington-post","name":"The Washington Post"},"author":"Patrick Svitek","title":"Trump offers ‘assurance’ U.S. won’t send ground troops to Ukraine - The Washington Post","description":"In a TV interview, the president suggested European nations would have troops on the ground in Ukraine, while the United States would support them in other ways.","url":"https://www.washingtonpost.com/politics/2025/08/19/trump-assurance-us-troops-ukraine-russia-peacekeeping/","urlToImage":"https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/BZEX2FEQW6O4B7BF3UPR7KC44A.JPG&w=1440","publishedAt":"2025-08-19T15:20:47Z","content":"President Donald Trump said Tuesday that the United States will help defend Ukraine after its war with Russia but that there will not be U.S. troops on the ground.\r\nYou have my assurance, Trump said … [+136 chars]"},{"source":{"id":null,"name":"Colts.com"},"author":null,"title":"Shane Steichen names Daniel Jones Colts’ starting quarterback - Colts.com","description":"Steichen made the announcement on Tuesday that Jones, who signed as a free agent in March, will be the Colts' starting quarterback.","url":"https://www.colts.com/news/daniel-jones-starting-quarterback-qb1-shane-steichen-anthony-richardson","urlToImage":"https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/colts/kpadzyqglhbhl3w8nq33","publishedAt":"2025-08-19T15:18:20Z","content":null},{"source":{"id":"cbs-news","name":"CBS News"},"author":null,"title":"Woman arrested in Bali over cocaine allegedly smuggled in sex toy, could face death penalty if convicted - CBS News","description":"There are dozens of traffickers on death row in the country, including a cocaine-smuggling British grandmother.","url":"https://www.cbsnews.com/news/woman-arrested-bali-cocaine-sex-toy/","urlToImage":"https://assets1.cbsnewsstatic.com/hub/i/r/2025/08/19/dde1ac26-8c4c-44a5-9f21-5cea896ef506/thumbnail/1200x630/85a1dc0ac8740d09cd61c3e5decf6bb8/gettyimages-2221154415.jpg","publishedAt":"2025-08-19T15:15:08Z","content":"A woman has been arrested in Indonesia's Bali after allegedly trying to smuggle cocaine into the resort island using a sex toy and hiding drugs in her underwear, police said Tuesday.\r\nThe 42-year-old… [+2586 chars]"}]
+
+class SourceModel {
+  SourceModel({
+      this.status, 
+      this.totalResults, 
+      this.articles,});
+
+  SourceModel.fromJson(dynamic json) {
+    status = json['status'];
+    totalResults = json['totalResults'];
+    if (json['articles'] != null) {
+      articles = [];
+      json['articles'].forEach((v) {
+        articles?.add(Articles.fromJson(v));
+      });
+    }
+  }
+  String? status;
+  int? totalResults;
+  List<Articles>? articles;
+
+  Map<String, dynamic> toJson() {
+    final map = <String, dynamic>{};
+    map['status'] = status;
+    map['totalResults'] = totalResults;
+    if (articles != null) {
+      map['articles'] = articles?.map((v) => v.toJson()).toList();
+    }
+    return map;
+  }
+
+}
+
+/// source : {"id":"abc-news","name":"ABC News"}
+/// author : "The Associated Press"
+/// title : "5th person dies after a Legionnaires’ disease outbreak sickens dozens in New York City - ABC News"
+/// description : "A fifth person has died in connection with a Legionnaires’ disease outbreak in New York City"
+/// url : "https://abcnews.go.com/US/wireStory/5th-person-dies-after-legionnaires-disease-outbreak-sickens-124778230"
+/// urlToImage : "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_992.jpg"
+/// publishedAt : "2025-08-19T18:44:09Z"
+/// content : "NEW YORK -- A fifth person has died in connection with a Legionnaires disease outbreak in New York City, health officials said.\r\nThe outbreak in Central Harlem has sickened dozens since it began in l… [+1017 chars]"
+
+class Articles {
+  Articles({
+      this.source, 
+      this.author, 
+      this.title, 
+      this.description, 
+      this.url, 
+      this.urlToImage, 
+      this.publishedAt, 
+      this.content,});
+
+  Articles.fromJson(dynamic json) {
+    source = json['source'] != null ? Source.fromJson(json['source']) : null;
+    author = json['author'];
+    title = json['title'];
+    description = json['description'];
+    url = json['url'];
+    urlToImage = json['urlToImage'];
+    publishedAt = json['publishedAt'];
+    content = json['content'];
+  }
+  Source? source;
+  String? author;
+  String? title;
+  String? description;
+  String? url;
+  String? urlToImage;
+  String? publishedAt;
+  String? content;
+
+  Map<String, dynamic> toJson() {
+    final map = <String, dynamic>{};
+    if (source != null) {
+      map['source'] = source?.toJson();
+    }
+    map['author'] = author;
+    map['title'] = title;
+    map['description'] = description;
+    map['url'] = url;
+    map['urlToImage'] = urlToImage;
+    map['publishedAt'] = publishedAt;
+    map['content'] = content;
+    return map;
+  }
+
+}
+
+/// id : "abc-news"
+/// name : "ABC News"
+
+class Source {
+  Source({
+      this.id, 
+      this.name,});
+
+  Source.fromJson(dynamic json) {
+    id = json['id'];
+    name = json['name'];
+  }
+  String? id;
+  String? name;
+
+  Map<String, dynamic> toJson() {
+    final map = <String, dynamic>{};
+    map['id'] = id;
+    map['name'] = name;
+    return map;
+  }
+
+}
