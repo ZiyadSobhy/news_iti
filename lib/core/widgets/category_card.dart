@@ -1,11 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:news_iti/core/assets_manger.dart';
+
 
 class CategoryCard extends StatelessWidget {
-  const CategoryCard({super.key, this.onTap});
+  const CategoryCard({super.key, this.onTap, required this.image, required this.name});
 
   final void Function()? onTap;
+  final String image;
+  final String name;
 
   @override
   Widget build(BuildContext context) {
@@ -17,13 +19,13 @@ class CategoryCard extends StatelessWidget {
           children: [
             ClipRRect(
                 borderRadius: BorderRadius.circular(16.r),
-                child: Image.asset(ImageManger.image, height: 100.h,
+                child: Image.asset(image, height: 100.h,
                   width: 100.w,
                   fit: BoxFit.cover,)),
             SizedBox(height: 8.h,),
-            Text('Sports', style: TextStyle(
+            Text(name, style: TextStyle(
                 color: Colors.black,
-                fontSize: 16.sp,
+                fontSize: 14.sp,
                 fontWeight: FontWeight.w500
             ),)
           ],
